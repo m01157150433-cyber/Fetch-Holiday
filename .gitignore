@@ -1,0 +1,12 @@
+# Local / runtime
+data/cache/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temp test files
+_test_*.php
